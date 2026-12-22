@@ -117,7 +117,10 @@ tr.best { background: var(--accent-wash); }
   body { background: #fff; font-size: 12px; }
   main, .planner { display: block; padding: 0; max-width: none; }
   .panel { break-inside: avoid; }
-  .chart { height: 220px; }
+  .panel { padding: .8rem 1rem; margin-bottom: .8rem; }
+  .chart, .chart.short { height: 180px; }
+  th, td { padding: .3rem .5rem; }
+  .figures dd { font-size: 1.1rem; }
   .chart canvas { max-width: 100% !important; }
   * { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
 }
