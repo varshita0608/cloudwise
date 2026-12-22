@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Compare scenarios | CloudWise</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect x='1' y='9' width='4' height='6' fill='%23257de0'/><rect x='6' y='5' width='4' height='10' fill='%23257de0'/><rect x='11' y='1' width='4' height='14' fill='%23f47230'/></svg>">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="/">CloudWise</a>
+    <nav>
+      <a href="/">Plan a workload</a>
+      <a href="/compare" aria-current="page">Compare scenarios</a>
+      <a href="/rules">How we decide</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Compare two saved scenarios</h1>
+    <form id="pick" class="panel picker">
+      <label>First <select name="a"></select></label>
+      <label>Second <select name="b"></select></label>
+    </form>
+    <div id="message" class="errors" role="alert" hidden></div>
+    <div id="comparison"></div>
+    <h2>Saved scenarios</h2>
+    <ul id="list" class="scenario-list"></ul>
+  </main>
+  <footer>All prices come from the fictional ABES Cloud rate card. Nothing here is really charged.</footer>
+  <script src="/vendor/chart.umd.js"></script>
+  <script type="module" src="/js/compare.js"></script>
+</body>
+</html>

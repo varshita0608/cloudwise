@@ -67,6 +67,9 @@ app.use((error, req, res, next) => {
   if (error.type === "entity.too.large") {
     return res.status(413).json({ errors: ["The request body is too large."] });
   }
+  if (error.status >= 400 && error.status < 500) {
+    return res.status(error.status).json({ errors: ["The request could not be understood."] });
+  }
   console.error(error);
   res.status(500).json({ errors: ["The database could not be reached. Please try again in a moment."] });
 });

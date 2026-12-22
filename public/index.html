@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CloudWise: cloud service and cost advisor</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect x='1' y='9' width='4' height='6' fill='%23257de0'/><rect x='6' y='5' width='4' height='10' fill='%23257de0'/><rect x='11' y='1' width='4' height='14' fill='%23f47230'/></svg>">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="/">CloudWise</a>
+    <nav>
+      <a href="/" aria-current="page">Plan a workload</a>
+      <a href="/compare">Compare scenarios</a>
+      <a href="/rules">How we decide</a>
+    </nav>
+  </header>
+  <main class="planner">
+    <form id="workload" class="panel" novalidate>
+      <h1>Describe your workload</h1>
+
+      <div class="pair">
+        <label>Users <input type="number" name="users" min="1" step="1" value="800" required></label>
+        <label>VM size for IaaS
+          <select name="vmSize">
+            <option value="auto">Cheapest (automatic)</option>
+            <option value="small">Small</option>
+            <option value="medium">Medium</option>
+            <option value="large">Large</option>
+          </select>
+        </label>
+        <label>Storage (GB) <input type="number" name="storageGb" min="0" step="any" value="200" required></label>
+        <label>Data out (GB a month) <input type="number" name="dataOutGb" min="0" step="any" value="300" required></label>
+      </div>
+
+      <label class="check"><input type="checkbox" name="needsOsControl"> We need control of the operating system</label>
+      <label class="check"><input type="checkbox" name="dataOnCampus"> Data must stay on campus</label>
+      <label class="check"><input type="checkbox" name="sharedWithColleges"> Other colleges with the same rules will share it</label>
+
+      <fieldset>
+        <legend>Traffic over 24 hours, in requests per second</legend>
+        <label>Start from a template <select id="template"></select></label>
+        <div class="chart small"><canvas id="traffic-chart" role="img" aria-label="Traffic for each hour of the day"></canvas></div>
+        <details>
+          <summary>Edit the 24 values</summary>
+          <label>Paste 24 values, separated by commas or spaces
+            <input type="text" id="paste" placeholder="20, 10, 10, 10, ..."></label>
+          <div id="hours" class="hours"></div>
+        </details>
+      </fieldset>
+
+      <div id="form-errors" class="errors" role="alert" hidden></div>
+      <button type="submit" class="primary">Work out the best option</button>
+    </form>
+
+    <section id="output" aria-live="polite">
+      <div id="results"></div>
+      <form id="save" class="panel save no-print" hidden>
+        <label>Name this scenario <input type="text" name="name" maxlength="80" placeholder="e.g. ERP with campus data" required></label>
+        <button type="submit">Save and get a link</button>
+        <p id="save-status" role="status"></p>
+        <p class="note">Anyone who opens CloudWise can see saved scenarios, so leave out private details.</p>
+      </form>
+    </section>
+  </main>
+  <footer>All prices come from the fictional ABES Cloud rate card. Nothing here is really charged.</footer>
+  <script src="/vendor/chart.umd.js"></script>
+  <script type="module" src="/js/planner.js"></script>
+</body>
+</html>
