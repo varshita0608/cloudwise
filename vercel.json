@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "",
+  "outputDirectory": "public",
+  "rewrites": [
+    { "source": "/health", "destination": "/api/index" },
+    { "source": "/api/(.*)", "destination": "/api/index" },
+    { "source": "/scenario/:id", "destination": "/scenario.html" },
+    { "source": "/compare", "destination": "/compare.html" },
+    { "source": "/rules", "destination": "/rules.html" }
+  ]
+}
