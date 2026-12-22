@@ -4,7 +4,7 @@
 
 - **Project:** CloudWise
 - **Name:** Varshita Singh
-- **Roll number:** YOUR_ROLL_NO
+- **Roll number:** 2500320101300
 - **Problem chosen:** Problem 2, CloudWise
 - **Summary:** Recommends a cloud model, compares monthly costs and simulates 24 hours of scaling.
 
@@ -131,7 +131,7 @@ The `scenarios` table is created on first use.
 | `vmSize` | `auto`, `small`, `medium` or `large` | No, default `auto` |
 
 ```bash
-curl -X POST https://YOUR_APP.vercel.app/api/estimate \
+curl -X POST https://cloudwise-snowy.vercel.app/api/estimate \
   -H "Content-Type: application/json" \
   -d '{"users":800,"template":"college-erp","storageGb":200,"dataOutGb":300}'
 ```
@@ -159,8 +159,8 @@ It also returns `workload`, `vmSize`, `cheapest`, `mixedPlan`, `breakEven` and t
 
 ## 7. Important links
 
-- Live demo: https://YOUR_APP.vercel.app
-- Health check: https://YOUR_APP.vercel.app/health
+- Live demo: https://cloudwise-snowy.vercel.app
+- Health check: https://cloudwise-snowy.vercel.app/health
 - GitHub repository: https://github.com/varshita0608/cloudwise
 - Demo video: YOUR_VIDEO_URL
 
