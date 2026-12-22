@@ -1,0 +1,23 @@
+{
+  "name": "cloudwise",
+  "version": "1.0.0",
+  "description": "Service-model and cloud cost advisor (Cloud Hackathon 2026, Problem 2)",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env dev.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.3",
+    "@electric-sql/pglite-socket": "^0.3.4",
+    "chart.js": "^4.6.3"
+  }
+}
