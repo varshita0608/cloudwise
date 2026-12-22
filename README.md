@@ -161,7 +161,7 @@ It also returns `workload`, `vmSize`, `cheapest`, `mixedPlan`, `breakEven` and t
 
 - Live demo: https://YOUR_APP.vercel.app
 - Health check: https://YOUR_APP.vercel.app/health
-- GitHub repository: YOUR_REPO_URL
+- GitHub repository: https://github.com/varshita0608/cloudwise
 - Demo video: YOUR_VIDEO_URL
 
 No login is needed.
