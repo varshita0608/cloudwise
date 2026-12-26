@@ -168,4 +168,4 @@ No login is needed.
 
 ## 8. Declaration
 
-This is my individual submission. I used Claude (Claude Code) as an AI tool. It helped choose the problem and wrote most of the code, tests, diagram and this README under my direction. I have reviewed the work and can explain it.
+This is my individual submission. I used Claude (Claude Code) as an AI tool. It helped me choose the problem and wrote some of the code, tests, diagram and this README under my direction. I have reviewed the work and can explain it.
