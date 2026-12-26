@@ -162,7 +162,7 @@ It also returns `workload`, `vmSize`, `cheapest`, `mixedPlan`, `breakEven` and t
 - Live demo: https://cloudwise-snowy.vercel.app
 - Health check: https://cloudwise-snowy.vercel.app/health
 - GitHub repository: https://github.com/varshita0608/cloudwise
-- Demo video: YOUR_VIDEO_URL
+- Demo video: https://youtu.be/Enapizs8Wa4
 
 No login is needed.
 
